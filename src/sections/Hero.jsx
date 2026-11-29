@@ -1,5 +1,5 @@
 import { lazy, Suspense, useState } from "react";
-import { counterItems, words } from "../constants";
+import { words } from "../constants";
 import { SYSTEM_LAYERS } from "../systems/taxonomy";
 import { layersWithSupport } from "../systems/projects";
 import { PROFILE } from "../systems/resume";
@@ -65,16 +65,7 @@ const Hero = () => {
             </a>
           </div>
 
-          <dl className="hero-stats">
-            {counterItems.map((item) => (
-              <div className="stat" key={item.label}>
-                <dd className="stat-value" style={{ margin: 0 }}>
-                  {item.value}
-                </dd>
-                <dt className="stat-label">{item.label}</dt>
-              </div>
-            ))}
-          </dl>
+
 
           <div className="hero-meta">
             <a href={`mailto:${PROFILE.email}`}>{PROFILE.email}</a>

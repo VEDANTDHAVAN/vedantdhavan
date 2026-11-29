@@ -51,12 +51,7 @@ const words = [
   { text: "Code", imgPath: "/images/code.svg", index: 7 },
 ];
 
-const counterItems = [
-  { value: 2, suffix: "+", label: "Years of Experience" },
-  { value: 10, suffix: "+", label: "Completed Projects" },
-  { value: 10, suffix: "+", label: "Certifications" },
-  { value: 20, suffix: "+", label: "Skills Learned" },
-];
+
 
 const logoIconsList = [
   {
@@ -316,7 +311,7 @@ export {
   words,
   abilities,
   logoIconsList,
-  counterItems,
+
   eduCards,
   expLogos,
   Experience,
