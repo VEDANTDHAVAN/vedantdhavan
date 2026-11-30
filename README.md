@@ -60,10 +60,10 @@ End-to-end Transaction Fraud Detection Platform with XGBoost, SHAP explainabilit
 
 🌐 Demo: https://transactionfraud-risk-detection.streamlit.app/
 
-### 🚀 property-post-maker
-Property Post Maker that turns four property details into a ready-to-share real estate creative with live preview, property image support, automatic branding/contact details, responsive design, and PNG export.
+### 🚀 prompt-ops-mini-dashboard
+Next.js Prompt Ops dashboard for migrating and evaluating prompts across LLMs, featuring async workflows, scoring logic, and clean UI patterns.
 
-🌐 Demo: https://property-post-maker-sage.vercel.app
+🌐 Demo: https://prompt-ops-mini-dashboard.vercel.app
 
 
 <!-- PROJECTS_END -->
