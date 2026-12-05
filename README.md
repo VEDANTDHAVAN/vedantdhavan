@@ -103,7 +103,6 @@ Next.js Prompt Ops dashboard for migrating and evaluating prompts across LLMs, f
 - Worked on intern-assignment-llm-cost-optimization
 - Updated vedantdhavan
 - Updated MLProblems
-- Worked on unvibecode
 <!-- ACTIVITY_END -->
 
 ---
@@ -112,7 +111,7 @@ Next.js Prompt Ops dashboard for migrating and evaluating prompts across LLMs, f
 
 <!-- WEEKLY_START -->
 - 16 push commits
-- 5 repositories updated
+- 4 repositories updated
 <!-- WEEKLY_END -->
 
 ---
