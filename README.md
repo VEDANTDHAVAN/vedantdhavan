@@ -40,15 +40,15 @@ I build **intelligent systems that automate real workflows** — combining
 # 🚀 Featured Projects
 
 <!-- PROJECTS_START -->
-### 🚀 graphrag-benchmark
-2M-token benchmark comparing LLM-only, Basic RAG, and NetworkX-based GraphRAG with scientific papers, accuracy evaluation, and interactive dashboard.
-
-🌐 Demo: https://graphrag-benchmark.vercel.app
-
 ### 🚀 vedantdhavan
 Architectural portfolio showcasing my journey.
 
 🌐 Demo: https://vedantdhavan.vercel.app
+
+### 🚀 graphrag-benchmark
+2M-token benchmark comparing LLM-only, Basic RAG, and NetworkX-based GraphRAG with scientific papers, accuracy evaluation, and interactive dashboard.
+
+🌐 Demo: https://graphrag-benchmark.vercel.app
 
 ### 🚀 PRismAI
 AI-powered multi-agent code review platform that analyzes GitHub pull requests for bugs, security vulnerabilities, performance bottlenecks, and code smells using context-aware AI workflows and real-time review pipelines.
@@ -102,7 +102,6 @@ Next.js Prompt Ops dashboard for migrating and evaluating prompts across LLMs, f
 - Updated Traceable-AI-Ingest
 - Worked on intern-assignment-llm-cost-optimization
 - Updated vedantdhavan
-- Updated MLProblems
 <!-- ACTIVITY_END -->
 
 ---
@@ -110,8 +109,8 @@ Next.js Prompt Ops dashboard for migrating and evaluating prompts across LLMs, f
 # 📌 This Week
 
 <!-- WEEKLY_START -->
-- 16 push commits
-- 4 repositories updated
+- 13 push commits
+- 3 repositories updated
 <!-- WEEKLY_END -->
 
 ---
