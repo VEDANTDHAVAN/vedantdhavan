@@ -101,7 +101,6 @@ Next.js Prompt Ops dashboard for migrating and evaluating prompts across LLMs, f
 <!-- ACTIVITY_START -->
 - Updated Traceable-AI-Ingest
 - Worked on intern-assignment-llm-cost-optimization
-- Updated vedantdhavan
 <!-- ACTIVITY_END -->
 
 ---
@@ -109,8 +108,8 @@ Next.js Prompt Ops dashboard for migrating and evaluating prompts across LLMs, f
 # 📌 This Week
 
 <!-- WEEKLY_START -->
-- 11 push commits
-- 3 repositories updated
+- 10 push commits
+- 2 repositories updated
 <!-- WEEKLY_END -->
 
 ---
