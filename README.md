@@ -101,7 +101,6 @@ Next.js Prompt Ops dashboard for migrating and evaluating prompts across LLMs, f
 <!-- ACTIVITY_START -->
 - Updated auto-rag-guardrail
 - Updated Traceable-AI-Ingest
-- Worked on intern-assignment-llm-cost-optimization
 <!-- ACTIVITY_END -->
 
 ---
@@ -110,7 +109,7 @@ Next.js Prompt Ops dashboard for migrating and evaluating prompts across LLMs, f
 
 <!-- WEEKLY_START -->
 - 20 push commits
-- 3 repositories updated
+- 2 repositories updated
 <!-- WEEKLY_END -->
 
 ---
