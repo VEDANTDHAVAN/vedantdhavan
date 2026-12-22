@@ -108,7 +108,7 @@ Next.js Prompt Ops dashboard for migrating and evaluating prompts across LLMs, f
 # 📌 This Week
 
 <!-- WEEKLY_START -->
-- 20 push commits
+- 19 push commits
 - 2 repositories updated
 <!-- WEEKLY_END -->
 
